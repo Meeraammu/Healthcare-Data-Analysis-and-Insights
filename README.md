@@ -212,8 +212,7 @@ The interactive dashboards are structured into three analytical views to give fr
 ### 1. Power BI Interactive Fraud Analytics Dashboard
 *Overview of KPI cards, fraud risk distribution, weekend service trends, and high-cost procedure breakdowns.*
 
-![Image](Images/dashboard images)
----
+!(Images/Power Bi dashboard image .png---)
 
 ### 2. Power BI Anomaly & Provider Drill-Down View
 *Detailed analysis of duplicate claims, unpaid balances, and high-frequency provider/patient outliers.*
